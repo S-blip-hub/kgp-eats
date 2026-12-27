@@ -4,6 +4,8 @@ A website for finding a place to eat on the IIT Kharagpur campus: browse 24 eate
 
 I first worked on this brief as an Associate Development Member of the Developers' Society, IIT Kharagpur, where it was the web development task in summer 2023. This repository is a fresh version written in December 2026.
 
+**Try it:** [s-blip-hub.github.io/kgp-eats](https://s-blip-hub.github.io/kgp-eats/) runs in the browser; accounts and comments there stay on your own device.
+
 ![Home page](design/screenshot.png)
 
 | Brief | How it is done |
@@ -40,8 +42,10 @@ Opening `docs/` on a plain web server runs a demo that keeps accounts and commen
 |---|---|---|
 | Words only | 65% (26) | 72.5% (29) |
 | Words + meaning | 70% (28) | 77.5% (31) |
+| Words + meaning, then Qwen 2.5 7B chooses | 87.5% (35) | 87.5% (35) |
+| Words + meaning, then Llama 3.1 8B chooses | **92.5% (37)** | **92.5% (37)** |
 
-On the 20 development requests both methods score 75%. I wrote the requests myself, so they are a check on the code and not a record of real users. Two kinds of request still fail: a different word for the same dish ("dumplings" for momos), and dishes the listings do not mention, since most menus have one or two entries.
+Both models are open source and ran on a free Colab T4 GPU. On the 20 development requests the scores were 75%, 75%, 85% and 95%. I wrote the requests myself, so they are a check on the code and not a record of real users. Search alone misses a different word for the same dish ("dumplings" for momos), which the model fixes. Dishes the listings do not mention still fail, since most menus have one or two entries.
 
 ## Notes on safety
 
