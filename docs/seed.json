@@ -1,0 +1,330 @@
+{
+ "note": "Names, places and descriptions come from the sources named in each entry and may be out of date. Prices are not listed because no reliable source was found; owners add them.",
+ "eateries": [
+  {
+   "name": "Heritage",
+   "area": "CCD and Heritage area",
+   "price": "mid",
+   "about": "Full-service North Indian restaurant, air-conditioned",
+   "tags": [
+    "North Indian"
+   ],
+   "menu": [
+    "North Indian meals"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "Cafe Coffee Day",
+   "area": "CCD and Heritage area",
+   "price": "high",
+   "about": "Coffee shop on the path from the Gymkhana to the Main Building",
+   "tags": [
+    "Coffee"
+   ],
+   "menu": [
+    "Coffee"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "Mio Amore",
+   "area": "CCD and Heritage area",
+   "price": "mid",
+   "about": "Cake shop; cakes often sell out by late evening",
+   "tags": [
+    "Bakery"
+   ],
+   "menu": [
+    "Cakes"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "Banana Leaf",
+   "area": "CCD and Heritage area",
+   "price": "mid",
+   "about": "Full-service South Indian restaurant",
+   "tags": [
+    "South Indian"
+   ],
+   "menu": [
+    "South Indian meals"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "SmartPind",
+   "area": "CCD and Heritage area",
+   "price": "mid",
+   "about": "North Indian and Punjabi food",
+   "tags": [
+    "North Indian",
+    "Punjabi"
+   ],
+   "menu": [
+    "Punjabi meals"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "Amul Ice Cream Centre",
+   "area": "CCD and Heritage area",
+   "price": "low",
+   "about": "Ice cream by the scoop",
+   "tags": [
+    "Dessert"
+   ],
+   "menu": [
+    "Ice cream"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "Waterballs",
+   "area": "CCD and Heritage area",
+   "price": "mid",
+   "about": "Pani puri and chaat counter",
+   "tags": [
+    "Snacks"
+   ],
+   "menu": [
+    "Pani puri",
+    "Chaat"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "Tikka",
+   "area": "Aahar and Tikka complex, opposite the Clocktower",
+   "price": "low",
+   "about": "Very cheap with a wide variety",
+   "tags": [
+    "Snacks",
+    "North Indian"
+   ],
+   "menu": [
+    "Snacks"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "Domino's",
+   "area": "Aahar and Tikka complex, opposite the Clocktower",
+   "price": "na",
+   "about": "Pizza chain outlet",
+   "tags": [
+    "Fast food"
+   ],
+   "menu": [
+    "Pizza"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "KFC",
+   "area": "Aahar and Tikka complex, opposite the Clocktower",
+   "price": "na",
+   "about": "Fried chicken chain outlet",
+   "tags": [
+    "Fast food"
+   ],
+   "menu": [
+    "Fried chicken"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "WOW Momo",
+   "area": "Aahar and Tikka complex, opposite the Clocktower",
+   "price": "high",
+   "about": "Momos and Chinese dishes",
+   "tags": [
+    "Chinese",
+    "Fast food"
+   ],
+   "menu": [
+    "Momos"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "Keventers",
+   "area": "Aahar and Tikka complex, opposite the Clocktower",
+   "price": "high",
+   "about": "Milkshakes and ice cream",
+   "tags": [
+    "Dessert"
+   ],
+   "menu": [
+    "Milkshakes",
+    "Ice cream"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "Subway",
+   "area": "Nalanda",
+   "price": "high",
+   "about": "Sandwich chain outlet, on the lighter side",
+   "tags": [
+    "Fast food"
+   ],
+   "menu": [
+    "Sandwiches"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "MFS Canteen",
+   "area": "Nalanda",
+   "price": "low",
+   "about": "Small menu, always hot and often crowded",
+   "tags": [
+    "North Indian",
+    "Snacks"
+   ],
+   "menu": [
+    "Aloo paratha"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "Roosters",
+   "area": "Nalanda",
+   "price": "mid",
+   "about": "Fast food",
+   "tags": [
+    "Fast food"
+   ],
+   "menu": [
+    "Fast food"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "PFC",
+   "area": "PAN loop, near the side road to LBS Hall",
+   "price": "high",
+   "about": "Chinese, North and South Indian, and Continental",
+   "tags": [
+    "Chinese",
+    "North Indian",
+    "South Indian"
+   ],
+   "menu": [
+    "Chinese meals",
+    "North Indian meals"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "Sahara",
+   "area": "Beside Dreamland",
+   "price": "mid",
+   "about": "Known for its biryani",
+   "tags": [
+    "North Indian"
+   ],
+   "menu": [
+    "Biryani"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "Dreamland",
+   "area": "Beside Sahara",
+   "price": "high",
+   "about": "Large menu with a Bengali influence",
+   "tags": [
+    "Bengali"
+   ],
+   "menu": [
+    "Bengali meals"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "Super Duper",
+   "area": "On campus",
+   "price": "high",
+   "about": "Wraps and fast food",
+   "tags": [
+    "Fast food"
+   ],
+   "menu": [
+    "Wraps"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "Billoo's",
+   "area": "On campus",
+   "price": "na",
+   "about": "Known for its Punjabi food",
+   "tags": [
+    "Punjabi",
+    "North Indian"
+   ],
+   "menu": [
+    "Punjabi meals"
+   ],
+   "source": "iitkgp.ac.in"
+  },
+  {
+   "name": "Chhedis",
+   "area": "At the Puri gate",
+   "price": "na",
+   "about": "Long-running dhaba at the edge of campus",
+   "tags": [
+    "Dhaba"
+   ],
+   "menu": [
+    "Dhaba meals"
+   ],
+   "source": "iitkgp.ac.in"
+  },
+  {
+   "name": "HJB Canteen",
+   "area": "HJB Hall, opposite the Gymkhana",
+   "price": "mid",
+   "about": "Night canteen",
+   "tags": [
+    "South Indian",
+    "North Indian"
+   ],
+   "menu": [
+    "Wraps",
+    "Biryani",
+    "Juices"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "VS Canteen",
+   "area": "VS Hall",
+   "price": "low",
+   "about": "Night canteen, among the cheapest on campus",
+   "tags": [
+    "Snacks"
+   ],
+   "menu": [
+    "Milkshakes"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  },
+  {
+   "name": "JCB Canteen",
+   "area": "JCB Hall, behind HJB",
+   "price": "low",
+   "about": "Night canteen, cheaper than HJB with a shorter menu",
+   "tags": [
+    "Snacks"
+   ],
+   "menu": [
+    "Snacks"
+   ],
+   "source": "KGP Freshers' Repo 2025"
+  }
+ ]
+}
