@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 940" width="1500" height="940"><rect width="1500" height="940" fill="#f7f7f7"/>
+<text x="40" y="46" font-size="24" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">KGP Eats: low-fidelity wireframe</text>
+<text x="40" y="72" font-size="14" font-weight="400" text-anchor="start" fill="#555" font-family="Inter,Arial,sans-serif">1 Home   2 Eatery page   3 Home on a phone</text>
+<text x="40" y="112" font-size="16" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">1 Home</text>
+<rect x="40" y="126" width="620" height="780" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<text x="60" y="160" font-size="18" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">KGP Eats</text>
+<rect x="470" y="140" width="70" height="30" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<text x="505" y="160" font-size="12" font-weight="400" text-anchor="middle" fill="#222" font-family="Inter,Arial,sans-serif">Sign in</text>
+<rect x="550" y="140" width="92" height="30" rx="4" fill="#333" stroke="#333" stroke-width="1.4" />
+<text x="596" y="160" font-size="11" font-weight="400" text-anchor="middle" fill="#fff" font-family="Inter,Arial,sans-serif">Create account</text>
+<path d="M40 182H660" stroke="#999"/>
+<text x="60" y="220" font-size="22" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Where to eat on campus</text>
+<rect x="60" y="238" width="480" height="36" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<text x="74" y="261" font-size="12" font-weight="400" text-anchor="start" fill="#777" font-family="Inter,Arial,sans-serif">Describe what you want to eat</text>
+<rect x="550" y="238" width="90" height="36" rx="4" fill="#333" stroke="#333" stroke-width="1.4" />
+<text x="595" y="261" font-size="13" font-weight="600" text-anchor="middle" fill="#fff" font-family="Inter,Arial,sans-serif">Suggest</text>
+<rect x="60" y="286" width="280" height="34" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<text x="74" y="308" font-size="12" font-weight="400" text-anchor="start" fill="#777" font-family="Inter,Arial,sans-serif">Search by name or dish</text>
+<rect x="350" y="286" width="160" height="34" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<text x="364" y="308" font-size="12" font-weight="400" text-anchor="start" fill="#777" font-family="Inter,Arial,sans-serif">All areas  ▾</text>
+<rect x="520" y="286" width="120" height="34" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<text x="534" y="308" font-size="12" font-weight="400" text-anchor="start" fill="#777" font-family="Inter,Arial,sans-serif">Any price  ▾</text>
+<rect x="60" y="340" width="186" height="170" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<rect x="60" y="340" width="186" height="90" rx="4" fill="#e6e6e6" stroke="#777" stroke-width="1.4" /><path d="M60 340L246 430M246 340L60 430" stroke="#aaa"/>
+<text x="72" y="452" font-size="13" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Eatery name</text>
+<rect x="72" y="462" width="120" height="6" rx="3" fill="#bbb"/>
+<text x="72" y="494" font-size="11" font-weight="400" text-anchor="start" fill="#555" font-family="Inter,Arial,sans-serif">Price level · ★ rating</text>
+<rect x="257" y="340" width="186" height="170" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<rect x="257" y="340" width="186" height="90" rx="4" fill="#e6e6e6" stroke="#777" stroke-width="1.4" /><path d="M257 340L443 430M443 340L257 430" stroke="#aaa"/>
+<text x="269" y="452" font-size="13" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Eatery name</text>
+<rect x="269" y="462" width="120" height="6" rx="3" fill="#bbb"/>
+<text x="269" y="494" font-size="11" font-weight="400" text-anchor="start" fill="#555" font-family="Inter,Arial,sans-serif">Price level · ★ rating</text>
+<rect x="454" y="340" width="186" height="170" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<rect x="454" y="340" width="186" height="90" rx="4" fill="#e6e6e6" stroke="#777" stroke-width="1.4" /><path d="M454 340L640 430M640 340L454 430" stroke="#aaa"/>
+<text x="466" y="452" font-size="13" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Eatery name</text>
+<rect x="466" y="462" width="120" height="6" rx="3" fill="#bbb"/>
+<text x="466" y="494" font-size="11" font-weight="400" text-anchor="start" fill="#555" font-family="Inter,Arial,sans-serif">Price level · ★ rating</text>
+<rect x="60" y="524" width="186" height="170" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<rect x="60" y="524" width="186" height="90" rx="4" fill="#e6e6e6" stroke="#777" stroke-width="1.4" /><path d="M60 524L246 614M246 524L60 614" stroke="#aaa"/>
+<text x="72" y="636" font-size="13" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Eatery name</text>
+<rect x="72" y="646" width="120" height="6" rx="3" fill="#bbb"/>
+<text x="72" y="678" font-size="11" font-weight="400" text-anchor="start" fill="#555" font-family="Inter,Arial,sans-serif">Price level · ★ rating</text>
+<rect x="257" y="524" width="186" height="170" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<rect x="257" y="524" width="186" height="90" rx="4" fill="#e6e6e6" stroke="#777" stroke-width="1.4" /><path d="M257 524L443 614M443 524L257 614" stroke="#aaa"/>
+<text x="269" y="636" font-size="13" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Eatery name</text>
+<rect x="269" y="646" width="120" height="6" rx="3" fill="#bbb"/>
+<text x="269" y="678" font-size="11" font-weight="400" text-anchor="start" fill="#555" font-family="Inter,Arial,sans-serif">Price level · ★ rating</text>
+<rect x="454" y="524" width="186" height="170" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<rect x="454" y="524" width="186" height="90" rx="4" fill="#e6e6e6" stroke="#777" stroke-width="1.4" /><path d="M454 524L640 614M640 524L454 614" stroke="#aaa"/>
+<text x="466" y="636" font-size="13" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Eatery name</text>
+<rect x="466" y="646" width="120" height="6" rx="3" fill="#bbb"/>
+<text x="466" y="678" font-size="11" font-weight="400" text-anchor="start" fill="#555" font-family="Inter,Arial,sans-serif">Price level · ★ rating</text>
+<rect x="60" y="708" width="186" height="170" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<rect x="60" y="708" width="186" height="90" rx="4" fill="#e6e6e6" stroke="#777" stroke-width="1.4" /><path d="M60 708L246 798M246 708L60 798" stroke="#aaa"/>
+<text x="72" y="820" font-size="13" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Eatery name</text>
+<rect x="72" y="830" width="120" height="6" rx="3" fill="#bbb"/>
+<text x="72" y="862" font-size="11" font-weight="400" text-anchor="start" fill="#555" font-family="Inter,Arial,sans-serif">Price level · ★ rating</text>
+<rect x="257" y="708" width="186" height="170" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<rect x="257" y="708" width="186" height="90" rx="4" fill="#e6e6e6" stroke="#777" stroke-width="1.4" /><path d="M257 708L443 798M443 708L257 798" stroke="#aaa"/>
+<text x="269" y="820" font-size="13" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Eatery name</text>
+<rect x="269" y="830" width="120" height="6" rx="3" fill="#bbb"/>
+<text x="269" y="862" font-size="11" font-weight="400" text-anchor="start" fill="#555" font-family="Inter,Arial,sans-serif">Price level · ★ rating</text>
+<rect x="454" y="708" width="186" height="170" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<rect x="454" y="708" width="186" height="90" rx="4" fill="#e6e6e6" stroke="#777" stroke-width="1.4" /><path d="M454 708L640 798M640 708L454 798" stroke="#aaa"/>
+<text x="466" y="820" font-size="13" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Eatery name</text>
+<rect x="466" y="830" width="120" height="6" rx="3" fill="#bbb"/>
+<text x="466" y="862" font-size="11" font-weight="400" text-anchor="start" fill="#555" font-family="Inter,Arial,sans-serif">Price level · ★ rating</text>
+<text x="700" y="112" font-size="16" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">2 Eatery page</text>
+<rect x="700" y="126" width="480" height="780" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<text x="720" y="160" font-size="18" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">KGP Eats</text>
+<path d="M700 182H1180" stroke="#999"/>
+<rect x="720" y="200" width="240" height="130" rx="4" fill="#e6e6e6" stroke="#777" stroke-width="1.4" /><path d="M720 200L960 330M960 200L720 330" stroke="#aaa"/>
+<text x="720" y="362" font-size="20" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Eatery name</text>
+<text x="720" y="384" font-size="12" font-weight="400" text-anchor="start" fill="#555" font-family="Inter,Arial,sans-serif">Area · price level · ★ rating</text>
+<rect x="720" y="398" width="230" height="6" rx="3" fill="#bbb"/><rect x="720" y="412" width="138" height="6" rx="3" fill="#bbb"/>
+<text x="720" y="456" font-size="15" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Menu</text>
+<text x="720" y="484" font-size="12" font-weight="400" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Dish</text>
+<text x="960" y="484" font-size="12" font-weight="400" text-anchor="end" fill="#555" font-family="Inter,Arial,sans-serif">₹ price</text>
+<path d="M720 493H960" stroke="#ccc"/>
+<text x="720" y="514" font-size="12" font-weight="400" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Dish</text>
+<text x="960" y="514" font-size="12" font-weight="400" text-anchor="end" fill="#555" font-family="Inter,Arial,sans-serif">₹ price</text>
+<path d="M720 523H960" stroke="#ccc"/>
+<text x="720" y="544" font-size="12" font-weight="400" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Dish</text>
+<text x="960" y="544" font-size="12" font-weight="400" text-anchor="end" fill="#555" font-family="Inter,Arial,sans-serif">₹ price</text>
+<path d="M720 553H960" stroke="#ccc"/>
+<text x="720" y="574" font-size="12" font-weight="400" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Dish</text>
+<text x="960" y="574" font-size="12" font-weight="400" text-anchor="end" fill="#555" font-family="Inter,Arial,sans-serif">₹ price</text>
+<path d="M720 583H960" stroke="#ccc"/>
+<text x="720" y="604" font-size="12" font-weight="400" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Dish</text>
+<text x="960" y="604" font-size="12" font-weight="400" text-anchor="end" fill="#555" font-family="Inter,Arial,sans-serif">₹ price</text>
+<path d="M720 613H960" stroke="#ccc"/>
+<text x="985" y="214" font-size="15" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Comments</text>
+<rect x="985" y="226" width="175" height="30" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<text x="996" y="246" font-size="12" font-weight="400" text-anchor="start" fill="#777" font-family="Inter,Arial,sans-serif">Rating  ▾</text>
+<rect x="985" y="264" width="175" height="70" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<text x="996" y="284" font-size="12" font-weight="400" text-anchor="start" fill="#777" font-family="Inter,Arial,sans-serif">Write a comment</text>
+<rect x="985" y="344" width="110" height="30" rx="4" fill="#333" stroke="#333" stroke-width="1.4" />
+<text x="1040" y="364" font-size="12" font-weight="600" text-anchor="middle" fill="#fff" font-family="Inter,Arial,sans-serif">Post comment</text>
+<text x="985" y="408" font-size="12" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Name  ★★★★</text>
+<rect x="985" y="418" width="170" height="6" rx="3" fill="#bbb"/><rect x="985" y="432" width="102" height="6" rx="3" fill="#bbb"/>
+<path d="M985 456H1160" stroke="#ccc"/>
+<text x="985" y="480" font-size="12" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Name  ★★★★</text>
+<rect x="985" y="490" width="170" height="6" rx="3" fill="#bbb"/><rect x="985" y="504" width="102" height="6" rx="3" fill="#bbb"/>
+<path d="M985 528H1160" stroke="#ccc"/>
+<text x="985" y="552" font-size="12" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Name  ★★★★</text>
+<rect x="985" y="562" width="170" height="6" rx="3" fill="#bbb"/><rect x="985" y="576" width="102" height="6" rx="3" fill="#bbb"/>
+<path d="M985 600H1160" stroke="#ccc"/>
+<text x="985" y="624" font-size="12" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Name  ★★★★</text>
+<rect x="985" y="634" width="170" height="6" rx="3" fill="#bbb"/><rect x="985" y="648" width="102" height="6" rx="3" fill="#bbb"/>
+<path d="M985 672H1160" stroke="#ccc"/>
+<text x="720" y="740" font-size="12" font-weight="400" text-anchor="start" fill="#555" font-family="Inter,Arial,sans-serif">Owner sees: add a dish, set a price, remove a dish</text>
+<rect x="720" y="754" width="150" height="32" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<rect x="880" y="754" width="60" height="32" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<rect x="950" y="754" width="90" height="32" rx="4" fill="#333" stroke="#333" stroke-width="1.4" />
+<text x="995" y="774" font-size="12" font-weight="600" text-anchor="middle" fill="#fff" font-family="Inter,Arial,sans-serif">Save dish</text>
+<text x="1220" y="112" font-size="16" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">3 Home on a phone</text>
+<rect x="1220" y="126" width="240" height="520" rx="22" fill="#fff" stroke="#777" stroke-width="2" />
+<text x="1238" y="166" font-size="15" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">KGP Eats</text>
+<rect x="1380" y="148" width="62" height="26" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<text x="1411" y="165" font-size="11" font-weight="400" text-anchor="middle" fill="#222" font-family="Inter,Arial,sans-serif">Sign in</text>
+<text x="1238" y="208" font-size="17" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Where to eat</text>
+<rect x="1238" y="222" width="204" height="32" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<rect x="1238" y="262" width="204" height="32" rx="4" fill="#fff" stroke="#777" stroke-width="1.4" />
+<rect x="1238" y="308" width="204" height="86" rx="4" fill="#e6e6e6" stroke="#777" stroke-width="1.4" /><path d="M1238 308L1442 394M1442 308L1238 394" stroke="#aaa"/>
+<text x="1238" y="414" font-size="13" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Eatery name</text>
+<rect x="1238" y="422" width="130" height="6" rx="3" fill="#bbb"/>
+<rect x="1238" y="446" width="204" height="86" rx="4" fill="#e6e6e6" stroke="#777" stroke-width="1.4" /><path d="M1238 446L1442 532M1442 446L1238 532" stroke="#aaa"/>
+<text x="1238" y="552" font-size="13" font-weight="700" text-anchor="start" fill="#222" font-family="Inter,Arial,sans-serif">Eatery name</text>
+<rect x="1238" y="560" width="130" height="6" rx="3" fill="#bbb"/>
+<text x="1220" y="680" font-size="12" font-weight="400" text-anchor="start" fill="#555" font-family="Inter,Arial,sans-serif">Cards stack in one column.</text>
+<text x="1220" y="698" font-size="12" font-weight="400" text-anchor="start" fill="#555" font-family="Inter,Arial,sans-serif">Filters move under the search box.</text>
+</svg>

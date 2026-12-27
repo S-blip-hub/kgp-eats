@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1123 794" width="1123" height="794"><rect width="1123" height="794" fill="#fbfaf6"/><path d="M0 0H1123V150L0 330Z" fill="#12403a"/><path d="M0 330L1123 150V168L0 348Z" fill="#d39b2f"/>
+<text x="80" y="110" font-size="44" font-weight="700" text-anchor="start" fill="#fff" font-family="Georgia,'Times New Roman',serif">Certificate of Participation</text>
+<text x="82" y="146" font-size="14" font-weight="400" text-anchor="start" fill="#cfe3df" font-family="Inter,Arial,sans-serif">Certificate template: replace the text in square brackets</text>
+<text x="80" y="420" font-size="18" font-weight="400" text-anchor="start" fill="#444" font-family="Georgia,'Times New Roman',serif">This certificate is presented to</text>
+<text x="80" y="480" font-size="42" font-weight="700" text-anchor="start" fill="#12403a" font-family="Georgia,'Times New Roman',serif">[Participant name]</text>
+<path d="M80 498H700" stroke="#d39b2f" stroke-width="2"/>
+<text x="80" y="540" font-size="18" font-weight="400" text-anchor="start" fill="#333" font-family="Georgia,'Times New Roman',serif">for taking part in [Workshop or event name]</text>
+<text x="80" y="568" font-size="18" font-weight="400" text-anchor="start" fill="#333" font-family="Georgia,'Times New Roman',serif">held at [Venue] on [Date].</text>
+<path d="M80 690H320M420 690H660" stroke="#555"/>
+<text x="80" y="712" font-size="14" font-weight="400" text-anchor="start" fill="#444" font-family="Inter,Arial,sans-serif">[Name], [Position]</text>
+<text x="420" y="712" font-size="14" font-weight="400" text-anchor="start" fill="#444" font-family="Inter,Arial,sans-serif">[Name], [Position]</text>
+<circle cx="920" cy="560" r="92" fill="none" stroke="#d39b2f" stroke-width="3"/><circle cx="920" cy="560" r="78" fill="#12403a"/>
+<text x="920" y="556" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" font-family="Georgia,'Times New Roman',serif">[Society</text>
+<text x="920" y="580" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" font-family="Georgia,'Times New Roman',serif">logo]</text>
+</svg>
