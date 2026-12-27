@@ -80,3 +80,9 @@ def test_model_can_only_pick_what_it_was_shown(c):
     assert suggest("biryani", es, lambda q, o: [{"id": 9999, "why": "made up"}, {"id": ok, "why": "known for biryani"}])["picks"] == [{"id": ok, "name": next(e["name"] for e in es if e["id"] == ok), "why": "known for biryani"}]
     def broken(q, o): raise TimeoutError
     assert suggest("biryani", es, broken)["by"] == "search"
+
+
+def test_search_by_meaning(c):
+    from server.suggest import embedder
+    if embedder():  # "thick shake" shares no word with "milkshakes"
+        assert "Keventers" in [p["name"] for p in c.post("/api/suggest", json={"question": "thick shake"}).json()["picks"]]
