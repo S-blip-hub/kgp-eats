@@ -54,7 +54,7 @@ def word_scores(question: str, eateries: list[dict]) -> list[float]:
     return out
 
 
-def retrieve(question: str, eateries: list[dict], k: int = 5, meaning: bool = True, floor: float = 0.185) -> list[dict]:
+def retrieve(question: str, eateries: list[dict], k: int = 5, meaning: bool = True, floor: float = 0.18) -> list[dict]:
     if not eateries:
         return []
     word = word_scores(question, eateries)
