@@ -1,0 +1,451 @@
+[
+ {
+  "split": "dev",
+  "request": "cheap paratha near Nalanda",
+  "suits": [
+   "MFS Canteen"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "somewhere for a birthday cake",
+  "suits": [
+   "Mio Amore"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "biryani for dinner",
+  "suits": [
+   "Sahara",
+   "HJB Canteen"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "dosa and idli",
+  "suits": [
+   "Banana Leaf",
+   "PFC",
+   "HJB Canteen"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "I am craving momos",
+  "suits": [
+   "WOW Momo"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "cold milkshake",
+  "suits": [
+   "Keventers",
+   "VS Canteen"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "lowest price snacks late at night",
+  "suits": [
+   "VS Canteen",
+   "JCB Canteen"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "quiet cafe for a cappuccino",
+  "suits": [
+   "Cafe Coffee Day"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "gol gappe",
+  "suits": [
+   "Waterballs"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "fried chicken bucket",
+  "suits": [
+   "KFC"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "light sandwich for lunch",
+  "suits": [
+   "Subway"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "sit-down North Indian dinner with AC",
+  "suits": [
+   "Heritage"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "fish curry Bengali style",
+  "suits": [
+   "Dreamland"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "cheese burst pizza",
+  "suits": [
+   "Domino's"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "butter chicken and naan",
+  "suits": [
+   "SmartPind",
+   "Billoo's",
+   "Heritage"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "a dhaba outside the main campus",
+  "suits": [
+   "Chhedis"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "something sweet and cold in summer",
+  "suits": [
+   "Amul Ice Cream Centre",
+   "Keventers"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "chicken roll",
+  "suits": [
+   "Super Duper",
+   "HJB Canteen"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "noodles and manchurian",
+  "suits": [
+   "PFC",
+   "WOW Momo"
+  ]
+ },
+ {
+  "split": "dev",
+  "request": "cheap food opposite the clock tower",
+  "suits": [
+   "Tikka"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "ice cream scoop",
+  "suits": [
+   "Amul Ice Cream Centre",
+   "Keventers"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "thick shake",
+  "suits": [
+   "Keventers",
+   "VS Canteen"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "dumplings",
+  "suits": [
+   "WOW Momo"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "espresso or latte",
+  "suits": [
+   "Cafe Coffee Day"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "pastry for a friend",
+  "suits": [
+   "Mio Amore"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "chole bhature style Punjabi meal",
+  "suits": [
+   "SmartPind",
+   "Billoo's"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "sambar vada breakfast",
+  "suits": [
+   "Banana Leaf",
+   "PFC",
+   "HJB Canteen"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "street food like chaat",
+  "suits": [
+   "Waterballs"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "order a margherita",
+  "suits": [
+   "Domino's"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "crispy chicken wings",
+  "suits": [
+   "KFC"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "healthy low calorie sub",
+  "suits": [
+   "Subway"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "hot aloo paratha between classes",
+  "suits": [
+   "MFS Canteen"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "macher jhol and rice",
+  "suits": [
+   "Dreamland"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "best known for biryani",
+  "suits": [
+   "Sahara"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "canteen open at midnight",
+  "suits": [
+   "HJB Canteen",
+   "VS Canteen",
+   "JCB Canteen"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "cheapest night canteen",
+  "suits": [
+   "VS Canteen",
+   "JCB Canteen"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "food at the Puri gate",
+  "suits": [
+   "Chhedis"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "restaurant to take my parents, air conditioned",
+  "suits": [
+   "Heritage"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "masala dosa in a proper restaurant",
+  "suits": [
+   "Banana Leaf"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "fresh juice at night",
+  "suits": [
+   "HJB Canteen"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "wrap to eat while walking",
+  "suits": [
+   "Super Duper",
+   "HJB Canteen"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "Chinese food",
+  "suits": [
+   "PFC",
+   "WOW Momo"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "continental food for a treat",
+  "suits": [
+   "PFC"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "very cheap with lots of variety",
+  "suits": [
+   "Tikka"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "dessert after dinner",
+  "suits": [
+   "Amul Ice Cream Centre",
+   "Keventers",
+   "Mio Amore"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "burger or fries near Nalanda",
+  "suits": [
+   "Roosters",
+   "Subway"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "snack near LBS Hall",
+  "suits": [
+   "PFC"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "tandoori roti and dal makhani",
+  "suits": [
+   "SmartPind",
+   "Billoo's",
+   "Heritage"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "rasgulla and Bengali thali",
+  "suits": [
+   "Dreamland"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "coffee on the way to the Main Building",
+  "suits": [
+   "Cafe Coffee Day"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "paneer tikka",
+  "suits": [
+   "SmartPind",
+   "Billoo's",
+   "Heritage",
+   "Tikka"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "food near JCB Hall",
+  "suits": [
+   "JCB Canteen"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "late night snacks under a tight budget",
+  "suits": [
+   "VS Canteen",
+   "JCB Canteen"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "toasted footlong",
+  "suits": [
+   "Subway"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "spicy golgappa",
+  "suits": [
+   "Waterballs"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "cake before it sells out",
+  "suits": [
+   "Mio Amore"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "old dhaba on the edge of campus",
+  "suits": [
+   "Chhedis"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "big menu for a group dinner",
+  "suits": [
+   "Dreamland"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "something hot and quick, small menu",
+  "suits": [
+   "MFS Canteen"
+  ]
+ },
+ {
+  "split": "test",
+  "request": "steamed or fried momo plate",
+  "suits": [
+   "WOW Momo"
+  ]
+ }
+]
