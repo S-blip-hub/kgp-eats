@@ -1,5 +1,7 @@
 # KGP Eats
 
+[![Tests](https://github.com/S-blip-hub/kgp-eats/actions/workflows/tests.yml/badge.svg)](https://github.com/S-blip-hub/kgp-eats/actions/workflows/tests.yml)
+
 A website for finding a place to eat on the IIT Kharagpur campus: browse 24 eateries, open a menu, leave a comment, or manage your own eatery.
 
 I first worked on this brief as an Associate Development Member of the Developers' Society, IIT Kharagpur, where it was the web development task in summer 2023. This repository is a fresh version written in December 2026.
