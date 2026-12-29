@@ -1,6 +1,6 @@
 # Git exercises
 
-The five exercises from the Developers' Society Git workshop of April 2023 ([brief](https://github.com/ParthGupta2510/git-tasks)), written in December 2026 as one script that also checks the result of each step.
+The five exercises from the Developers' Society Git workshop of April 2023 ([brief](https://github.com/ParthGupta2510/git-tasks)), written later as one script that also checks the result of each step.
 
 | Task | Skill | Check |
 |---|---|---|
