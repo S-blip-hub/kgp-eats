@@ -4,7 +4,7 @@
 
 A website for finding a place to eat on the IIT Kharagpur campus: browse 24 eateries, open a menu, leave a comment, or manage your own eatery.
 
-I first worked on this brief as an Associate Development Member of the Developers' Society, IIT Kharagpur, where it was the web development task in summer 2023. This repository is a fresh version written in December 2026.
+I first worked on this brief as an Associate Development Member of the Developers' Society, IIT Kharagpur, where it was the web development task in summer 2023. This repository is a fresh, later version of it.
 
 **Try it:** [s-blip-hub.github.io/kgp-eats](https://s-blip-hub.github.io/kgp-eats/) runs in the browser; accounts and comments there stay on your own device.
 
